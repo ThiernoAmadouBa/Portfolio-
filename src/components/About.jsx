@@ -11,10 +11,9 @@ const About = () => {
             <p>
               Développeur Fullstack passionné et motivé, doté de solides compétences en génie logiciel, 
               en développement d'applications web et en analyse de systèmes. Titulaire d'une licence en 
-              Informatique(option Génie Logiciel) à l'Université Iba Der Thiam de Thiés, et titulaire d'un certificat de Développeur Fullstack 
-              obtenu à GOMYCODE.
+              Informatique (option Génie Logiciel) à l'Université Iba Der Thiam de Thiés après 4 ans d'études, 
+              et titulaire d'un certificat de Développeur Fullstack obtenu à GOMYCODE.
             </p>
-            
             
             <div className="personal-info" style={{ marginTop: '2rem' }}>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem' }}>
@@ -50,7 +49,7 @@ const About = () => {
               </div>
               <div className="stat-item">
                 <User size={32} color="#2563eb" />
-                <span className="stat-number">3+</span>
+                <span className="stat-number">4</span>
                 <span className="stat-label">Années d'Études</span>
               </div>
             </div>
