@@ -146,6 +146,38 @@ const Contact = () => {
             </form>
           </div>
         </div>
+        <div className="qr-access-card">
+          <div className="qr-access-copy">
+            <span className="qr-access-eyebrow">ACCÈS RAPIDE</span>
+            <h3>Mon portfolio, en un scan</h3>
+            <p>
+              Scannez ce code avec votre téléphone pour retrouver mes projets,
+              mon parcours et mes coordonnées.
+            </p>
+            <a
+              href="/portfolio-qr.png"
+              download="thierno-amadou-ba-portfolio-qr.png"
+              className="qr-download-link"
+            >
+              Télécharger le QR code
+            </a>
+          </div>
+          <a
+            href="https://thiernoamadou-ba-portfolio.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ouvrir le portfolio public"
+            className="qr-image-link"
+          >
+            <img
+              src="/portfolio-qr.png"
+              alt="Code QR permettant d’ouvrir le portfolio de Thierno Amadou BA"
+              width="180"
+              height="180"
+              loading="lazy"
+            />
+          </a>
+        </div>
       </div>
     </section>
   )

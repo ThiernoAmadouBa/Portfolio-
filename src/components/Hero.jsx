@@ -1,5 +1,6 @@
 import React from 'react'
 import { ArrowRight, Code2, Database, Download, Github, Linkedin, Mail } from 'lucide-react'
+import InstallAppButton from './InstallAppButton'
 
 const Hero = () => {
   return (
@@ -35,6 +36,7 @@ const Hero = () => {
                 <Download size={18} />
                 Télécharger mon CV
               </a>
+              <InstallAppButton />
             </div>
             <div className="social-links hero-social-links">
               <a href="https://github.com/ThiernoAmadouBa" className="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Thierno Amadou BA">
