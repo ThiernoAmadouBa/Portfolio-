@@ -1,5 +1,5 @@
 import React from 'react'
-import { Download, Github, Linkedin, Mail } from 'lucide-react'
+import { ArrowRight, Code2, Database, Download, Github, Linkedin, Mail } from 'lucide-react'
 
 const Hero = () => {
   return (
@@ -7,49 +7,63 @@ const Hero = () => {
       <div className="container">
         <div className="hero-content">
           <div className="hero-text">
+            <div className="hero-eyebrow">
+              <span className="hero-eyebrow-dot" />
+              <span>En recherche active</span>
+              <span className="hero-eyebrow-divider">/</span>
+              <span>Thiès, Sénégal</span>
+            </div>
             <h1>
               Bonjour, je suis <span className="gradient-text">Thierno Amadou BA</span>
             </h1>
-            <h2>Développeur Fullstack Passionné</h2>
+            <h2>Développeur Fullstack · Étudiant en Master 2 SID</h2>
             <p>
-              Développeur Fullstack motivé, doté de solides compétences en génie logiciel 
-              et développement d'applications web. Passionné par l'innovation et la création 
-              de solutions technologiques d'envergure.
+              Je recherche une opportunité en développement Fullstack, data ou BI.
+              Je combine React, Node.js, Python et Power BI pour créer des applications
+              utiles et transformer les données en informations claires.
             </p>
             <div className="cta-buttons">
               <a href="#contact" className="btn btn-primary">
-                Me Contacter
+                Échanger sur une opportunité
+                <ArrowRight size={18} />
               </a>
-              <a href="/cv-thierno.pdf" download className="btn btn-secondary">
+              <a
+                href="/CV-Thierno-Amadou-BA.pdf"
+                download="CV-Thierno-Amadou-BA.pdf"
+                className="btn btn-secondary"
+              >
                 <Download size={18} />
-                Télécharger CV
+                Télécharger mon CV
               </a>
             </div>
-            <div className="social-links" style={{ marginTop: '2rem', justifyContent: 'flex-start', display: 'flex', gap: '1rem' }}>
-              <a href="https://github.com/ThiernoAmadouBa" className="social-link" target="_blank" rel="noopener noreferrer">
+            <div className="social-links hero-social-links">
+              <a href="https://github.com/ThiernoAmadouBa" className="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Thierno Amadou BA">
                 <Github size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/thierno-amadou-ba-123a19246" className="social-link" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/thierno-amadou-ba-123a19246" className="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Thierno Amadou BA">
                 <Linkedin size={20} />
               </a>
-              <a href="mailto:bathierno1910@gmail.com" className="social-link">
+              <a href="mailto:bathierno1910@gmail.com" className="social-link" aria-label="Envoyer un e-mail à Thierno Amadou BA">
                 <Mail size={20} />
               </a>
             </div>
           </div>
-          <div className="hero-image">
-            <div className="profile-image-placeholder">
-              <div className="profile-image" style={{ 
-                background: 'linear-gradient(135deg, #2563eb, #8b5cf6)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'white',
-                fontSize: '4rem',
-                fontWeight: 'bold'
-              }}>
-                TAB
-              </div>
+          <div className="hero-image hero-visual" aria-label="Profil de Thierno Amadou BA">
+            <div className="hero-orbit hero-orbit-one" />
+            <div className="hero-orbit hero-orbit-two" />
+            <div className="profile-card">
+              <div className="profile-image">TAB</div>
+              <span className="profile-card-label">FULLSTACK &amp; DATA</span>
+              <strong>Thierno Amadou BA</strong>
+              <span className="profile-card-caption">Master 2 SID · UADB</span>
+            </div>
+            <div className="hero-float-card hero-float-card-top">
+              <span className="hero-float-icon"><Code2 size={20} /></span>
+              <span><strong>Développement</strong><small>React · Node.js</small></span>
+            </div>
+            <div className="hero-float-card hero-float-card-bottom">
+              <span className="hero-float-icon"><Database size={20} /></span>
+              <span><strong>Data &amp; BI</strong><small>Analyse · Visualisation</small></span>
             </div>
           </div>
         </div>

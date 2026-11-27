@@ -18,14 +18,12 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    console.log('Formulaire envoyé:', formData)
-    alert('Message envoyé avec succès! Je vous répondrai dans les plus brefs délais.')
-    setFormData({
-      name: '',
-      email: '',
-      subject: '',
-      message: ''
-    })
+    const subject = encodeURIComponent(formData.subject)
+    const body = encodeURIComponent(
+      `${formData.message}\n\nCordialement,\n${formData.name}\n${formData.email}`
+    )
+
+    window.location.href = `mailto:bathierno1910@gmail.com?subject=${subject}&body=${body}`
   }
 
   return (
@@ -40,7 +38,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3>Email</h3>
-                <p>bathierno1910@gmail.com</p>
+                <p><a href="mailto:bathierno1910@gmail.com">bathierno1910@gmail.com</a></p>
               </div>
             </div>
             
@@ -50,7 +48,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3>Téléphone</h3>
-                <p>+221 77 252 68 51</p>
+                <p><a href="tel:+221772526851">+221 77 252 68 51</a></p>
               </div>
             </div>
             
@@ -70,7 +68,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3>Langues</h3>
-                <p>Français (Courant), Anglais (Professionnel)</p>
+                <p>Français (courant), Anglais (professionnel), Wolof et Poular (parlés)</p>
               </div>
             </div>
 
@@ -79,69 +77,74 @@ const Contact = () => {
                 <MessageCircle size={24} />
               </div>
               <div>
-                <h3>Centres d'intérêt</h3>
-                <p>Développement Web, Hackathons, Veille technologique, Football, NBA</p>
+                <h3>Loisirs</h3>
+                <p>Lecture, sport et documentaires</p>
               </div>
             </div>
           </div>
 
-          <form className="contact-form" onSubmit={handleSubmit}>
-            <div className="form-group">
-              <label htmlFor="name">Nom complet</label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                value={formData.name}
-                onChange={handleChange}
-                required
-                placeholder="Votre nom complet"
-              />
-            </div>
-            
-            <div className="form-group">
-              <label htmlFor="email">Email</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                required
-                placeholder="votre.email@example.com"
-              />
-            </div>
-            
-            <div className="form-group">
-              <label htmlFor="subject">Sujet</label>
-              <input
-                type="text"
-                id="subject"
-                name="subject"
-                value={formData.subject}
-                onChange={handleChange}
-                required
-                placeholder="Objet de votre message"
-              />
-            </div>
-            
-            <div className="form-group">
-              <label htmlFor="message">Message</label>
-              <textarea
-                id="message"
-                name="message"
-                value={formData.message}
-                onChange={handleChange}
-                required
-                placeholder="Décrivez votre projet ou posez-moi vos questions..."
-              ></textarea>
-            </div>
-            
-            <button type="submit" className="btn btn-primary">
-              <Send size={18} />
-              Envoyer le message
-            </button>
-          </form>
+          <div className="contact-form-wrapper">
+            <p className="contact-form-note">
+              Le formulaire préparera un courriel dans votre application de messagerie.
+            </p>
+            <form className="contact-form" onSubmit={handleSubmit}>
+              <div className="form-group">
+                <label htmlFor="name">Nom complet</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  required
+                  placeholder="Votre nom complet"
+                />
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                  placeholder="votre.email@example.com"
+                />
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="subject">Sujet</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  value={formData.subject}
+                  onChange={handleChange}
+                  required
+                  placeholder="Objet de votre message"
+                />
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
+                  required
+                  placeholder="Décrivez votre projet ou posez-moi vos questions..."
+                ></textarea>
+              </div>
+
+              <button type="submit" className="btn btn-primary">
+                <Send size={18} />
+                Préparer mon courriel
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </section>

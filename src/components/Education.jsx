@@ -4,24 +4,24 @@ import { GraduationCap } from 'lucide-react'
 const Education = () => {
   const educationData = [
     {
+      year: "2026-2027",
+      title: "Master 2 en Statistique et Informatique Décisionnelle (SID) — en cours",
+      institution: "Université Alioune Diop de Bambey (UADB)"
+    },
+    {
+      year: "2025-2026",
+      title: "Master 1 en Statistique et Informatique Décisionnelle (SID)",
+      institution: "Université Alioune Diop de Bambey (UADB)"
+    },
+    {
+      year: "2024-2025",
+      title: "Certificat Développeur Fullstack",
+      institution: "GOMYCODE, Dakar"
+    },
+    {
       year: "2023-2024",
-      title: "Licence 3 Informatique : Option Génie Logiciel",
-      institution: "Université Iba Der Thiam de Thiès"
-    },
-    {
-      year: "2022-2023",
-      title: "Licence 3 Informatique (Option Génie Logiciel)",
-      institution: "Université Iba Der Thiam de Thiès"
-    },
-    {
-      year: "2021-2022",
-      title: "Licence 2 Informatique (Tronc Commun)",
-      institution: "Université Iba Der Thiam de Thiès"
-    },
-    {
-      year: "2020-2021",
-      title: "Licence 1 Informatique (Tronc Commun)",
-      institution: "Université Iba Der Thiam de Thiès"
+      title: "Licence en Informatique, option Génie Logiciel",
+      institution: "Université Iba Der Thiam de Thiès (UIDT)"
     },
     {
       year: "2019-2020",

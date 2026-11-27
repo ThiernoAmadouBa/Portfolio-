@@ -1,5 +1,5 @@
 import React from 'react'
-import { User, Briefcase, Award, MapPin, Calendar, Phone } from 'lucide-react'
+import { User, Briefcase, Award, MapPin, Mail, Phone, Code2, BarChart3, Database } from 'lucide-react'
 
 const About = () => {
   return (
@@ -9,29 +9,29 @@ const About = () => {
         <div className="about-content">
           <div className="about-text">
             <p>
-              Développeur Fullstack passionné et motivé, doté de solides compétences en génie logiciel, 
-              en développement d'applications web et en analyse de systèmes. Titulaire d'une licence en 
-              Informatique (option Génie Logiciel) à l'Université Iba Der Thiam de Thiés après 4 ans d'études, 
-              et titulaire d'un certificat de Développeur Fullstack obtenu à GOMYCODE.
+              Développeur Fullstack et étudiant en Master 2 Statistique et Informatique
+              Décisionnelle à l’Université Alioune Diop de Bambey. Ma formation en génie
+              logiciel et en développement web s’enrichit d’une expertise en analyse
+              statistique, visualisation de données et machine learning.
             </p>
             
-            <div className="personal-info" style={{ marginTop: '2rem' }}>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <div className="personal-info">
+              <div className="info-grid">
+                <div className="info-item">
                   <User size={20} color="#2563eb" />
                   <span>Thierno Amadou BA</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                  <Calendar size={20} color="#2563eb" />
-                  <span>19/10/2001</span>
+                <div className="info-item">
+                  <Mail size={20} color="#2563eb" />
+                  <a href="mailto:bathierno1910@gmail.com">bathierno1910@gmail.com</a>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <div className="info-item">
                   <MapPin size={20} color="#2563eb" />
-                  <span>Thiès, Hersent</span>
+                  <span>Thiès, Sénégal</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <div className="info-item">
                   <Phone size={20} color="#2563eb" />
-                  <span>+221 77 252 68 51</span>
+                  <a href="tel:+221772526851">+221 77 252 68 51</a>
                 </div>
               </div>
             </div>
@@ -39,24 +39,45 @@ const About = () => {
             <div className="stats">
               <div className="stat-item">
                 <Briefcase size={32} color="#2563eb" />
-                <span className="stat-number">2+</span>
-                <span className="stat-label">Projets Professionnels</span>
+                <span className="stat-number">Web</span>
+                <span className="stat-label">Développement Fullstack</span>
               </div>
               <div className="stat-item">
                 <Award size={32} color="#2563eb" />
-                <span className="stat-number">1</span>
-                <span className="stat-label">Certification</span>
+                <span className="stat-number">Data</span>
+                <span className="stat-label">Statistique &amp; BI</span>
               </div>
               <div className="stat-item">
                 <User size={32} color="#2563eb" />
-                <span className="stat-number">4</span>
-                <span className="stat-label">Années d'Études</span>
+                <span className="stat-number">M2</span>
+                <span className="stat-label">Master SID en cours</span>
               </div>
             </div>
           </div>
           
           <div className="about-image">
-            {/* Vous pouvez ajouter une image ici */}
+            <div className="about-highlight-card">
+              <span className="about-card-eyebrow">MON APPROCHE</span>
+              <h3>À la rencontre du web et de la donnée</h3>
+              <p>
+                Un profil polyvalent pour concevoir des applications et mieux
+                exploiter les données qu’elles produisent.
+              </p>
+              <div className="about-focus-list">
+                <div className="about-focus-item">
+                  <span className="about-focus-icon"><Code2 size={20} /></span>
+                  <span><strong>Applications web</strong><small>Interfaces, API et développement Fullstack</small></span>
+                </div>
+                <div className="about-focus-item">
+                  <span className="about-focus-icon"><BarChart3 size={20} /></span>
+                  <span><strong>Analyse statistique</strong><small>Exploration, traitement et interprétation</small></span>
+                </div>
+                <div className="about-focus-item">
+                  <span className="about-focus-icon"><Database size={20} /></span>
+                  <span><strong>Informatique décisionnelle</strong><small>Reporting et visualisation de données</small></span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

@@ -1,5 +1,5 @@
 import React from 'react'
-import { ExternalLink, Github } from 'lucide-react'
+import { BarChart3, CheckSquare, ExternalLink, Github, Link2 } from 'lucide-react'
 
 const Projects = () => {
   const projects = [
@@ -32,52 +32,23 @@ const Projects = () => {
     }
   ]
 
+  const projectVisuals = {
+    crud: { icon: BarChart3, label: 'CRUD', title: 'Gestion des données' },
+    api: { icon: Link2, label: 'API REST', title: 'Intégration de données' },
+    taskmanager: { icon: CheckSquare, label: 'TASK MANAGER', title: 'Organisation des tâches' }
+  }
+
   const getProjectImage = (imageType) => {
-    const images = {
-      crud: (
-        <div style={{ 
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          color: 'white',
-          fontSize: '2rem',
-          fontWeight: 'bold',
-          height: '100%'
-        }}>
-          📊 CRUD
-        </div>
-      ),
-      api: (
-        <div style={{ 
-          background: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          color: 'white',
-          fontSize: '2rem',
-          fontWeight: 'bold',
-          height: '100%'
-        }}>
-          🔗 API
-        </div>
-      ),
-      taskmanager: (
-        <div style={{ 
-          background: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          color: 'white',
-          fontSize: '2rem',
-          fontWeight: 'bold',
-          height: '100%'
-        }}>
-          ✅ Tasks
-        </div>
-      )
-    }
-    return images[imageType] || images.crud
+    const visual = projectVisuals[imageType] || projectVisuals.crud
+    const Icon = visual.icon
+
+    return (
+      <div className={`project-art project-art-${imageType}`}>
+        <Icon size={42} strokeWidth={1.6} />
+        <span>{visual.label}</span>
+        <small>{visual.title}</small>
+      </div>
+    )
   }
 
   return (
@@ -85,8 +56,8 @@ const Projects = () => {
       <div className="container">
         <h2 className="section-title">Mes Projets Réalisés</h2>
         <p className="section-subtitle">
-          Découvrez mes applications web déployées et fonctionnelles. 
-          Chaque projet démontre mes compétences en développement frontend avec React.
+          Une sélection d’applications web autour des interfaces, des API REST et
+          de la gestion des données.
         </p>
         <div className="projects-grid">
           {projects.map(project => (

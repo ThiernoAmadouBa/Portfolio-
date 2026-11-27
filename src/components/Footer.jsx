@@ -14,8 +14,8 @@ const Footer = () => {
               Thierno Amadou BA
             </a>
             <p>
-              Développeur Fullstack passionné créant des solutions web innovantes 
-              avec les technologies modernes. Toujours à la recherche de nouveaux défis.
+              Développeur Fullstack et étudiant en Master 2 SID, à la croisée du
+              développement web, de la statistique et de la valorisation des données.
             </p>
           </div>
           
